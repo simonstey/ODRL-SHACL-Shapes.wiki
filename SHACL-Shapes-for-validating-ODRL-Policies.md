@@ -1,6 +1,6 @@
 Validator: http://shacl.org/playground/
 
-[3.1 Policy](3.1-Policy):
+[3.1 Policy](3.1-Policy)
 * A Policy MUST include the uid identification of the Policy.
 * A Policy MUST include the permission and/or prohibition Rule.
 
